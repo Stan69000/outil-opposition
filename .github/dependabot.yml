@@ -2,6 +2,8 @@ version: 2
 updates:
   - package-ecosystem: npm
     directory: /client
+    cooldown:
+      default-days: 7
     schedule:
       interval: weekly
       day: monday
@@ -16,6 +18,8 @@ updates:
 
   - package-ecosystem: npm
     directory: /server
+    cooldown:
+      default-days: 7
     schedule:
       interval: weekly
       day: monday
@@ -30,6 +34,8 @@ updates:
 
   - package-ecosystem: github-actions
     directory: /
+    cooldown:
+      default-days: 7
     schedule:
       interval: weekly
       day: monday
