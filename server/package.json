@@ -10,7 +10,7 @@
     "dev": "nodemon index.js"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^0.131.0",
+    "@anthropic-ai/sdk": "^1.14.0",
     "axios": "^1.21.1",
     "cheerio": "^1.0.0",
     "cors": "^2.8.5",
