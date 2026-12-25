@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.14.0",
-    "axios": "^1.21.1",
+    "axios": "^1.22.0",
     "cheerio": "^1.0.0",
     "cors": "^2.8.5",
     "docx": "^9.16.2",
